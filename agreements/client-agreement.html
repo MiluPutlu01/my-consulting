@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>MY Consulting — Client Agreement</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.68in 0.72in 0.72in;
+    @bottom-left {
+      content: "MY Consulting  ·  Client Agreement  ·  Confidential";
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+      font-size: 8.5pt;
+      color: #6a6258;
+    }
+    @bottom-right {
+      content: counter(page);
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+      font-size: 8.5pt;
+      color: #6a6258;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    color: #1c1915;
+    font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    font-size: 10.5pt;
+    line-height: 1.42;
+  }
+  h1 {
+    font-size: 22pt;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin: 0 0 2px;
+  }
+  .kicker {
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-size: 8.5pt;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #6a6258;
+    margin: 0 0 8px;
+  }
+  .rule { height: 1px; background: #1c1915; border: 0; margin: 10px 0 14px; }
+  h2 {
+    font-size: 12.5pt;
+    font-weight: 600;
+    margin: 16px 0 6px;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 11pt;
+    font-weight: 600;
+    margin: 12px 0 4px;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 7px; }
+  ol.terms { margin: 0; padding: 0; list-style: none; counter-reset: clause; }
+  ol.terms > li {
+    margin: 0 0 9px;
+    padding: 0;
+    page-break-inside: avoid;
+  }
+  ol.terms > li::before {
+    counter-increment: clause;
+    content: counter(clause) ".  ";
+    font-weight: 600;
+  }
+  ol.sub { margin: 4px 0 4px 18px; padding: 0; }
+  ol.sub li { margin: 0 0 3px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 10px;
+    page-break-inside: avoid;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 0.6px solid #d4cdc3;
+    padding: 5px 8px 5px 0;
+  }
+  th {
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-size: 8pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6a6258;
+    font-weight: 600;
+  }
+  td.money { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .blank {
+    display: inline-block;
+    min-width: 220px;
+    border-bottom: 0.7px solid #1c1915;
+    height: 0.95em;
+  }
+  .blank.short { min-width: 120px; }
+  .blank.long { min-width: 340px; }
+  .box {
+    border: 0.8px solid #1c1915;
+    padding: 8px 10px;
+    margin: 8px 0 12px;
+    page-break-inside: avoid;
+  }
+  table.pkg { margin: 0; page-break-inside: avoid; }
+  table.pkg td { border-bottom: 0.6px solid #d4cdc3; padding: 8px 10px 8px 0; }
+  table.pkg td.init { width: 92px; font-size: 9pt; }
+  table.pkg td.fee {
+    width: 118px;
+    text-align: right;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  table.pkg .line {
+    display: block;
+    margin-top: 8px;
+    border-bottom: 0.7px solid #1c1915;
+    height: 16px;
+  }
+  .caps {
+    font-size: 9.4pt;
+    line-height: 1.38;
+    letter-spacing: 0.01em;
+  }
+  .sign {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-top: 8px;
+    page-break-inside: avoid;
+  }
+  .sign p { margin-bottom: 12px; }
+  .muted { color: #5c564e; }
+  .lead { font-size: 11pt; }
+</style>
+</head>
+<body>
+
+<p class="kicker">Tampa, Florida</p>
+<h1>Client Agreement</h1>
+<p class="lead">Proposal, price, and terms. One contract.</p>
+<hr class="rule" />
+
+<p>This Client Agreement is between <strong>Milan Patel</strong> and <strong>Yash</strong>, together doing business as <strong>MY Consulting</strong> (the “Firm”), and the client named below (the “Client”). It is made as of the date of the last signature.</p>
+
+<table>
+  <tr><th style="width:28%">Client legal name</th><td><span class="blank long"></span></td></tr>
+  <tr><th>Type of entity and state</th><td><span class="blank long"></span></td></tr>
+  <tr><th>Address</th><td><span class="blank long"></span></td></tr>
+  <tr><th>Signer, name and title</th><td><span class="blank long"></span></td></tr>
+  <tr><th>Email for notices</th><td><span class="blank long"></span></td></tr>
+  <tr><th>Start date</th><td><span class="blank short"></span></td></tr>
+</table>
+
+<h2>1. What the Client is buying</h2>
+<p>The Client initials each package it is buying. It may initial one monthly package. It may also initial Diagnostic, alone or with that monthly package. It may initial Build alone or with the others. A package without initials is not bought. If the Client signs and then pays an invoice that names a package, that package is selected.</p>
+
+<table class="pkg">
+  <tr>
+    <td class="init">Initials<span class="line"></span></td>
+    <td><strong>Numbers.</strong> Consulting on what the Client’s own figures say. Two working sessions a month, up to 90 minutes each, with Milan Patel or Yash. A written set of priorities each month, including what to ignore. Pricing, budget, forecast, concentration, and operating risk. The look at the numbers is done in Prism from files the Client provides.</td>
+    <td class="fee">$4,500<br />per month</td>
+  </tr>
+</table>
+<table class="pkg">
+  <tr>
+    <td class="init">Initials<span class="line"></span></td>
+    <td><strong>Reach.</strong> Positioning and the words the business uses. A monthly plan for content and campaigns. Management of the campaigns the Client approves. Direction for photography, video, and the site. The Client pays media and production vendors itself.</td>
+    <td class="fee">$3,500<br />per month</td>
+  </tr>
+</table>
+<table class="pkg">
+  <tr>
+    <td class="init">Initials<span class="line"></span></td>
+    <td><strong>Numbers and Reach.</strong> Both monthly packages above, on the same term. Do not also initial Numbers or Reach.</td>
+    <td class="fee">$7,000<br />per month</td>
+  </tr>
+</table>
+<table class="pkg">
+  <tr>
+    <td class="init">Initials<span class="line"></span></td>
+    <td><strong>Diagnostic.</strong> One written read of the numbers and the first priorities, delivered within ten business days after the Client has given the Firm the files it asked for. If the Client starts a monthly package within 30 days after delivery, the Firm credits this fee in full against the first month.</td>
+    <td class="fee">$2,500<br />once</td>
+  </tr>
+</table>
+<table class="pkg">
+  <tr>
+    <td class="init">Initials<span class="line"></span></td>
+    <td><strong>Build.</strong> Software, a dashboard, an integration, or extraction of figures from the Client’s documents. Work starts only when both parties sign a statement of work that states the deliverable, the assumptions, and the fee. A fixed fee, if used, is at least $8,000, billed 40 percent at signing of that statement, 40 percent at the midpoint it names, and 20 percent on delivery. Otherwise the fee is $200 an hour. Fee for this order, if already agreed: <span class="blank"></span></td>
+    <td class="fee">$200 / hour<br />or fixed fee</td>
+  </tr>
+</table>
+
+<p>Work outside the package is $200 an hour. The Firm does not do that work unless the Client approves it in writing first, including by email. Expenses over $100 need the same approval. Approved expenses are billed at cost, with no markup.</p>
+<p>The first conversation is free and creates no duty to go on. This Agreement starts when both parties have signed it.</p>
+
+<h2>2. The terms control</h2>
+<p>The package above is the proposal and the price. Sections 3 through 16 are the legal terms. If a sentence in the package conflicts with those terms, the terms win. The Firm’s website, a sales email, and talks before signing are not part of this Agreement. A statement of work for Build is part of this Agreement once both parties sign it. If that statement conflicts with these terms, these terms win, except on deliverable, timetable, and fee, where the statement of work wins.</p>
+
+<h2>3. How the work is done</h2>
+<ol class="terms">
+  <li>The Firm will perform the selected package with reasonable care and skill. Milan Patel and Yash do the work. They may use a helper for production, and they remain responsible for that helper.</li>
+  <li>The Firm will say so if it believes it is the wrong fit. Either party may decline to start. After signing, the term in section 5 applies.</li>
+  <li>Numbers work uses the Client’s own records. The Firm does not audit those records, does not re-key them into a second set of books, and does not sign an accountant’s opinion. Prism shows figures from the files the Client supplies and lets a figure be opened to the lines behind it. A wrong source file produces a wrong figure.</li>
+  <li>Reach work recommends. The Client approves what is published and what is spent. The Firm does not buy media in its own name.</li>
+  <li>The Firm does not give legal advice, tax advice, an audit, a compilation, a review, payroll service, or a recommendation to buy or sell a security.</li>
+</ol>
+
+<h2>4. What is not included</h2>
+<p>Unless a signed statement of work says otherwise, the fee does not include bookkeeping, tax returns, a new accounting system, payroll, ad spend, a photo or video shoot, print, a full website build, or software licenses the Client needs from someone else. Those stay the Client’s to buy, or they are a separate written fee.</p>
+
+<h2>5. Term and fees</h2>
+<ol class="terms">
+  <li>A monthly package runs for an initial term of three months from the start date, and then month to month. Either party may stop the month-to-month period by written notice given at least 30 days ahead. Notice during the initial term, other than under section 13.2, takes effect at the end of the initial term.</li>
+  <li>If the Client ends a monthly package during the initial term other than for the Firm’s uncured material breach, the Client shall pay the monthly fee through the end of that initial term. The fee for a month that has started is earned.</li>
+  <li>The Firm invoices a monthly fee in advance. A Diagnostic is invoiced on signing. A fixed Build fee is invoiced 40 percent on signing of the statement of work, 40 percent at the midpoint stated in it, and 20 percent on delivery. Hourly fees and expenses are invoiced monthly in arrears.</li>
+  <li>The Client shall pay each invoice within 10 days. A sum unpaid after that date bears interest at 1.5 percent a month, or the highest rate Florida law allows, whichever is less. The Firm may pause work if an invoice is 10 days overdue. The term does not stop during a pause. The Firm may restart when the overdue sum, interest, and any reasonable cost of collection are paid.</li>
+  <li>Fees are in United States dollars and are exclusive of tax. The Client shall pay a sales or similar tax that the law imposes on the fee, other than tax on the Firm’s income.</li>
+</ol>
+
+<h2>6. What the Client must do</h2>
+<ol class="terms">
+  <li>The Client shall give the Firm the files, access, and decisions the work needs, in time for the Firm to meet the package. Delay on the Client’s side moves the Firm’s dates by at least the same number of days.</li>
+  <li>The Client shall make sure the information it gives is accurate and that it has the right to share it. The Firm may rely on it without an independent check.</li>
+  <li>The Client decides. A recommendation is not a decision the Firm has taken for the Client.</li>
+</ol>
+
+<h2>7. No promised result</h2>
+<p>The Firm does not promise a level of revenue, profit, saving, lead, ranking, traffic, or any other business result. The Client has not relied on any such promise. The only promise about quality is section 3.1.</p>
+
+<h2>8. Confidentiality and the Client’s records</h2>
+<ol class="terms">
+  <li>“Confidential Information” means information one party receives from the other that a reasonable person would treat as private, including the Client’s financial records, customer lists, and unreleased plans, and the Firm’s methods, templates, and pricing. It does not include information that is public through no fault of the receiver, was already lawfully held, is independently developed, or is rightfully received from someone else.</li>
+  <li>The receiver shall use Confidential Information only to perform this Agreement, shall not disclose it except to people who need it for that purpose and are bound to keep it private, and shall protect it as it protects its own private information, and in any event with reasonable care.</li>
+  <li>A party may disclose Confidential Information if the law, a regulator, or a court requires it. Where the law allows, it shall give the other party notice before it does.</li>
+  <li>The Client owns its data and its source files. The Firm does not sell them and does not use them to train a public model. Until a writing signed by the Client says otherwise, the Firm reads those files on a machine the Client or the Firm uses for the session, and does not place the Client’s financial records on a server the Firm controls. If the Client later wants a hosted workspace, the parties will sign a short addendum that names where the records will be kept before any record is moved.</li>
+  <li>Within 30 days after this Agreement ends, and on written request, the Firm shall return or delete the Client’s Confidential Information. The Firm may keep one copy required for a legal duty, or copies that sit in ordinary backups until those backups expire, provided the duty in this section continues to bind those copies.</li>
+  <li>This section lasts for three years after the Agreement ends. A trade secret is protected for as long as it remains a trade secret.</li>
+</ol>
+
+<h2>9. Ownership</h2>
+<ol class="terms">
+  <li>On full payment, the Client owns the deliverables made for it under this Agreement. “Deliverables” means the written priorities, the Diagnostic, campaign materials created for the Client, and the software or files described in a statement of work.</li>
+  <li>The Firm keeps Prism, its methods, templates, and anything it owned before the work or developed without using the Client’s Confidential Information. The Client receives a non-exclusive license to use those materials only as they are embedded in a deliverable, and only for its own business. The Client does not receive Prism’s source, and does not receive the right to resell the Firm’s methods.</li>
+  <li>The Client is responsible for the materials it supplies. The Firm is responsible for what the Firm originally writes or builds.</li>
+</ol>
+
+<h2>10. People</h2>
+<p>During the engagement and for 12 months after it ends, neither party shall knowingly solicit for employment a person the other party introduced who materially did the work. A general public advertisement is not solicitation. This limit protects each party’s interest in the people doing the work. It does not stop either party from serving other customers. The Firm’s work for the Client is not exclusive.</p>
+
+<h2>11. Liability</h2>
+<p class="caps">EXCEPT FOR THE CLIENT’S DUTY TO PAY FEES, A PARTY’S GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, OR A PARTY’S INFRINGEMENT OF THE OTHER PARTY’S INTELLECTUAL PROPERTY, EACH PARTY’S TOTAL LIABILITY ARISING OUT OF THIS AGREEMENT WILL NOT EXCEED THE FEES THE CLIENT ACTUALLY PAID THE FIRM UNDER THIS AGREEMENT IN THE TWELVE MONTHS BEFORE THE CLAIM AROSE.</p>
+<p class="caps">EXCEPT FOR THE CLIENT’S DUTY TO PAY FEES AND FOR A PARTY’S WILLFUL MISCONDUCT, NEITHER PARTY WILL BE LIABLE FOR LOST PROFITS, LOST REVENUE, OR ANY INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, EVEN IF TOLD THEY WERE POSSIBLE.</p>
+<p>A claim must be brought within two years after the claimant knew, or should have known, of the facts. After that, it is barred.</p>
+
+<h2>12. Indemnity</h2>
+<ol class="terms">
+  <li>The Client shall indemnify the Firm and Milan Patel and Yash against a third-party claim, and the resulting damages and reasonable attorneys’ fees, to the extent the claim arises from materials the Client supplied, from information the Client warranted was accurate, or from a decision the Client made.</li>
+  <li>The Firm shall indemnify the Client against a third-party claim that a deliverable the Firm originally created infringes a United States copyright or a trade secret, and against the resulting damages and reasonable attorneys’ fees. This duty does not apply to the extent the claim arises from Client materials, a change the Firm did not make, or a combination the Firm did not approve. If a claim is made, the Firm may procure a right to use the deliverable, replace it, or refund the fees paid for that deliverable. That is the Client’s only remedy for that claim.</li>
+  <li>The indemnified party shall give prompt notice, shall let the indemnifying party control the defense, and shall not settle without consent, which shall not be unreasonably withheld. A delay in notice relieves the indemnifying party only to the extent the delay prejudiced the defense.</li>
+</ol>
+
+<h2>13. Ending the work</h2>
+<ol class="terms">
+  <li>Either party may end a month-to-month term as section 5.1 says. A Diagnostic ends when it is delivered and paid for. Build ends when the statement of work is complete and paid for, unless that statement provides an earlier end.</li>
+  <li>Either party may end this Agreement for a material breach if the breach is not cured within 10 days after written notice. No cure period applies to a failure to pay that has already reached the pause right in section 5.4, to a willful breach of section 8, or to insolvency.</li>
+  <li>When the Agreement ends, the Client shall pay fees and approved expenses through the effective end date, including any remaining initial-term fees owed under section 5.2. The Firm shall deliver work that has been paid for. Sections 7, 8, 9, 10, 11, 12, 14, and 15 survive.</li>
+</ol>
+
+<h2>14. Disputes</h2>
+<p>Florida law governs this Agreement, without its conflict-of-law rules. The state courts in Hillsborough County, Florida, and the federal courts in the Middle District of Florida, Tampa Division, are the exclusive venues. Each party consents to personal jurisdiction there.</p>
+<p class="caps">EACH PARTY WAIVES A JURY TRIAL IN ANY ACTION ARISING OUT OF THIS AGREEMENT.</p>
+<p>The prevailing party in an action to enforce this Agreement shall recover its reasonable attorneys’ fees and costs from the other party.</p>
+
+<h2>15. General</h2>
+<ol class="terms">
+  <li>The Firm is an independent contractor. Nothing in this Agreement creates a partnership, a joint venture, or employment between the parties. Neither party may bind the other.</li>
+  <li>The Firm may name the Client as a client only with the Client’s prior written consent. The Firm will not publish the Client’s figures.</li>
+  <li>Notices under this Agreement must be in writing and are effective when sent by email to reach@m-yconsulting.com for the Firm, and to the Client email on the first page, or to a replacement email a party later gives in writing. A notice of breach or of ending the Agreement is also effective three business days after it is posted by certified mail to the address on the first page.</li>
+  <li>Neither party may assign this Agreement without the other’s written consent, except that the Firm may assign it to a company the partners form to carry on MY Consulting, and except that either party may assign it to a successor of all or substantially all of its business. Any other assignment is void.</li>
+  <li>If a court holds a provision unenforceable, the rest remains in force, and the provision is modified to the minimum extent needed to make it enforceable.</li>
+  <li>A waiver must be in writing. A failure to enforce once is not a waiver.</li>
+  <li>This Agreement is the entire agreement on its subject. It may be changed only by a writing signed by both parties. It may be signed in counterparts, including electronic signatures. A signed copy is an original.</li>
+  <li>Descriptions on m-yconsulting.com are not terms of this Agreement.</li>
+</ol>
+
+<h2>16. Signatures</h2>
+<p>By signing, each person agrees to this Agreement and represents that he or she has authority to bind the party named.</p>
+
+<div class="sign">
+  <div>
+    <p><strong>The Firm</strong><br />Milan Patel and Yash, doing business as MY Consulting</p>
+    <p>Signature <span class="blank"></span><br />Milan Patel, partner<br />Date <span class="blank short"></span></p>
+    <p>Signature <span class="blank"></span><br />Yash, partner<br />Full legal name <span class="blank"></span><br />Date <span class="blank short"></span></p>
+  </div>
+  <div>
+    <p><strong>The Client</strong><br /><span class="blank long"></span></p>
+    <p>Signature <span class="blank"></span><br />Name <span class="blank"></span><br />Title <span class="blank"></span><br />Date <span class="blank short"></span></p>
+  </div>
+</div>
+
+<p class="muted" style="margin-top:18px;">MY Consulting · reach@m-yconsulting.com · (678) 815-8688 · Tampa, Florida</p>
+
+</body>
+</html>
