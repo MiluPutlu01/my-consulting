@@ -64,170 +64,19 @@
     });
   }
 
-  /* ── Prism demo film ────────────────────────────────────────────────────── */
+  /* ── Landing reel ───────────────────────────────────────────────────────── */
 
-  const film = document.getElementById('film');
-
-  if (film) {
-    const scenes = [...film.querySelectorAll('.scene')];
-    const dots = [...film.querySelectorAll('.film-dot')];
-    const caption = document.getElementById('film-caption');
-    const bar = document.getElementById('film-bar');
-    const sweep = film.querySelector('.film-sweep');
-    const appName = document.getElementById('film-app');
-
-    // Per scene: caption, how long it holds, and what the window is called.
-    const BEATS = [
-      { cap: 'The problem', hold: 2600, app: 'Ledger.xlsx' },
-      { cap: 'Questions a spreadsheet cannot answer', hold: 4200, app: 'Ledger.xlsx' },
-      { cap: 'Clarity', hold: 2600, app: 'Prism' },
-      { cap: 'The same file, made legible', hold: 4200, app: 'Prism' },
-      { cap: 'Open any figure to the lines behind it', hold: 4200, app: 'Prism' },
-      { cap: 'Reach', hold: 2600, app: 'Campaigns' },
-      { cap: 'Marketing with something true to say', hold: 4200, app: 'Campaigns' },
-      { cap: 'Proof', hold: 2600, app: 'Results' },
-      { cap: 'What came back, measured', hold: 4600, app: 'Results' },
-    ];
-
-    let current = 0;
-    let timer = null;
-    let startedAt = null;
-    let raf = null;
-    let playing = false;
-
-    const countUp = (scene) => {
-      scene.querySelectorAll('[data-count]').forEach((el) => {
-        const target = Number(el.dataset.count);
-        const prefix = el.dataset.prefix || '';
-        const suffix = el.dataset.suffix || '';
-        const from = performance.now();
-        const DURATION = 1100;
-
-        const tick = (now) => {
-          const t = Math.min((now - from) / DURATION, 1);
-          const value = Math.round(target * (1 - Math.pow(1 - t, 3)));
-          el.textContent =
-            prefix + (target >= 1000 ? value.toLocaleString() : String(value)) + suffix;
-          if (t < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-      });
-    };
-
-    const trackProgress = () => {
-      cancelAnimationFrame(raf);
-      const step = (now) => {
-        const t = Math.min((now - startedAt) / BEATS[current].hold, 1);
-        bar.style.width = `${t * 100}%`;
-        if (t < 1 && playing) raf = requestAnimationFrame(step);
-      };
-      raf = requestAnimationFrame(step);
-    };
-
-    const markAct = () => {
-      const act = Number(scenes[current].dataset.act);
-      dots.forEach((d, i) => d.classList.toggle('is-active', i === act));
-    };
-
-    const show = (next) => {
-      scenes[current]?.classList.remove('is-active');
-      current = next;
-      scenes[current].classList.add('is-active');
-      markAct();
-
-      // Restart the sweep by taking the class off and forcing a reflow.
-      sweep.classList.remove('run');
-      void sweep.offsetWidth;
-      sweep.classList.add('run');
-
-      appName.textContent = BEATS[current].app;
-
-      caption.classList.add('swap');
-      setTimeout(() => {
-        caption.textContent = BEATS[current].cap;
-        caption.classList.remove('swap');
-      }, 260);
-
-      if (scenes[current].querySelector('[data-count]')) countUp(scenes[current]);
-
-      startedAt = performance.now();
-      trackProgress();
-
-      clearTimeout(timer);
-      if (playing) {
-        timer = setTimeout(() => show((current + 1) % scenes.length), BEATS[current].hold);
-      }
-    };
-
-    dots.forEach((dot) =>
-      dot.addEventListener('click', () => {
-        playing = false; // a deliberate click stops the reel; the visitor is steering
-        clearTimeout(timer);
-        cancelAnimationFrame(raf);
-        show(Number(dot.dataset.go));
-        bar.style.width = '100%';
-      }),
-    );
-
-    const startFilm = () => {
-      if (playing) return;
-      playing = true;
-      startedAt = performance.now();
-      trackProgress();
-      timer = setTimeout(() => show(1), BEATS[0].hold);
-    };
-
-    // Roughly in view. A cheap second opinion so the reel is never left unstarted.
-    const filmInView = () => {
-      const r = film.getBoundingClientRect();
-      return r.top < innerHeight * 0.9 && r.bottom > innerHeight * 0.1;
-    };
-
-    if (motionOk) {
-      if ('IntersectionObserver' in window) {
-        const filmIO = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (!entry.isIntersecting) return;
-              startFilm();
-              filmIO.disconnect();
-            });
-          },
-          { threshold: 0.35 },
-        );
-        filmIO.observe(film);
-      }
-
-      if (filmInView()) {
-        startFilm();
-      } else {
-        const onScroll = () => {
-          if (!filmInView()) return;
-          startFilm();
-          removeEventListener('scroll', onScroll);
-        };
-        addEventListener('scroll', onScroll, { passive: true });
-      }
-    } else {
-      // No motion: hold the frame that says the most on its own.
-      scenes[0].classList.remove('is-active');
-      scenes[3].classList.add('is-active');
-      current = 3;
-      markAct();
-      appName.textContent = BEATS[3].app;
-      caption.textContent = BEATS[3].cap;
-      scenes[3].querySelectorAll('[data-count]').forEach((el) => {
-        const n = Number(el.dataset.count);
-        el.textContent = (el.dataset.prefix || '') + n.toLocaleString() + (el.dataset.suffix || '');
-      });
-    }
+  const reel = document.getElementById('reel');
+  if (reel && !motionOk) {
+    reel.removeAttribute('autoplay');
+    reel.pause();
   }
 
   /* ── Contact form ───────────────────────────────────────────────────────── */
 
   const form = document.getElementById('contact-form');
   const note = document.getElementById('form-note');
-  const EMAIL = 'milanpatel476@gmail.com';
+  const EMAIL = 'reach@m-yconsulting.com';
 
   const errorFor = (id) => form.querySelector(`.err[data-for="${id}"]`);
 

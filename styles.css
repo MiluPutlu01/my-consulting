@@ -411,6 +411,33 @@ ol {
   margin-bottom: 44px;
 }
 
+.reel {
+  margin: 0;
+}
+
+.reel-frame {
+  position: relative;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line-2);
+  background: #000;
+  overflow: hidden;
+  box-shadow: 0 50px 90px -45px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(124, 140, 255, 0.06);
+}
+
+.reel-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000;
+}
+
+.reel-cap {
+  margin: 14px 2px 0;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+
 /* ── Prism demo film ──────────────────────────────────────────────────────── */
 
 .film {
