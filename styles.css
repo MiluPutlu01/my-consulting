@@ -6,20 +6,21 @@
    ============================================================================= */
 
 :root {
-  --bg: #07080c;
-  --bg-2: #0b0d14;
-  --panel: #10131d;
-  --panel-2: #141828;
-  --line: #1e2334;
-  --line-2: #2a3048;
+  --bg: #14110e;
+  --bg-2: #1c1713;
+  --panel: #241e18;
+  --panel-2: #2c251e;
+  --line: #3a3128;
+  --line-2: #4e4236;
 
-  --ink: #eef1f8;
-  --ink-2: #aab3c9;
-  --ink-3: #737d96;
+  --ink: #f6f1e8;
+  --ink-2: #cfc3b4;
+  --ink-3: #9c8e7e;
 
-  --accent: #7c8cff;
-  --accent-2: #4ad9c4;
-  --accent-soft: rgba(124, 140, 255, 0.14);
+  --accent: #e4b07a;
+  --accent-2: #c9844a;
+  --accent-soft: rgba(228, 176, 122, 0.16);
+  --on-accent: #1a120c;
 
   --r-sm: 10px;
   --r: 16px;
@@ -33,6 +34,7 @@
   --fs-h3: clamp(1.15rem, 1.8vw, 1.45rem);
   --fs-lede: clamp(1.02rem, 1.5vw, 1.2rem);
 
+  --serif: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
   --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
     "Apple Color Emoji", sans-serif;
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
@@ -68,9 +70,10 @@ h1,
 h2,
 h3 {
   margin: 0;
+  font-family: var(--serif);
   line-height: 1.08;
-  letter-spacing: -0.035em;
-  font-weight: 650;
+  letter-spacing: -0.03em;
+  font-weight: 560;
 }
 
 p {
@@ -119,7 +122,7 @@ ol {
   top: 0;
   z-index: 200;
   background: var(--accent);
-  color: #06070c;
+  color: var(--on-accent);
   padding: 12px 18px;
   border-radius: 0 0 var(--r-sm) 0;
   font-weight: 600;
@@ -163,7 +166,7 @@ ol {
 }
 
 .nav.stuck {
-  background: rgba(7, 8, 12, 0.82);
+  background: rgba(20, 17, 14, 0.86);
   backdrop-filter: saturate(150%) blur(14px);
   -webkit-backdrop-filter: saturate(150%) blur(14px);
   border-bottom-color: var(--line);
@@ -180,7 +183,8 @@ ol {
   display: flex;
   align-items: center;
   gap: 11px;
-  font-weight: 650;
+  font-family: var(--serif);
+  font-weight: 600;
   letter-spacing: -0.02em;
   margin-right: auto;
 }
@@ -271,7 +275,7 @@ ol {
   display: grid;
   gap: 2px;
   padding: 8px var(--pad) 20px;
-  background: rgba(7, 8, 12, 0.97);
+  background: rgba(20, 17, 14, 0.97);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
 }
@@ -314,14 +318,14 @@ ol {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--accent), #6272ff);
+  background: var(--accent);
   border-color: transparent;
-  color: #06070c;
+  color: var(--on-accent);
   font-weight: 640;
-  box-shadow: 0 8px 26px -10px rgba(124, 140, 255, 0.85);
+  box-shadow: 0 8px 26px -12px rgba(228, 176, 122, 0.55);
 }
 .btn-primary:hover {
-  box-shadow: 0 16px 38px -12px rgba(124, 140, 255, 0.95);
+  box-shadow: 0 16px 38px -14px rgba(228, 176, 122, 0.7);
 }
 
 .btn-ghost:hover {
@@ -356,8 +360,8 @@ ol {
   aspect-ratio: 1.5;
   transform: translateX(-50%);
   background:
-    radial-gradient(42% 46% at 32% 34%, rgba(124, 140, 255, 0.3), transparent 70%),
-    radial-gradient(38% 42% at 70% 44%, rgba(74, 217, 196, 0.16), transparent 70%);
+    radial-gradient(42% 46% at 30% 36%, rgba(228, 176, 122, 0.22), transparent 70%),
+    radial-gradient(36% 40% at 72% 48%, rgba(120, 64, 28, 0.2), transparent 72%);
   filter: blur(22px);
 }
 
@@ -375,9 +379,9 @@ ol {
 }
 
 .eyebrow {
-  font-family: var(--mono);
-  font-size: 0.76rem;
-  letter-spacing: 0.16em;
+  font-family: var(--serif);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--accent);
   margin: 0 0 22px;
@@ -391,10 +395,9 @@ ol {
 }
 
 .grad {
-  background: linear-gradient(100deg, var(--accent) 10%, var(--accent-2) 90%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--accent);
 }
 
 .lede {
@@ -417,11 +420,11 @@ ol {
 
 .reel-frame {
   position: relative;
-  border-radius: var(--r-lg);
-  border: 1px solid var(--line-2);
+  border-radius: 2px;
+  border: 1px solid #3a2e24;
   background: #000;
   overflow: hidden;
-  box-shadow: 0 50px 90px -45px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(124, 140, 255, 0.06);
+  box-shadow: 0 46px 80px -40px rgba(0, 0, 0, 0.9);
 }
 
 .reel-video {
@@ -433,8 +436,10 @@ ol {
 
 .reel-cap {
   margin: 14px 2px 0;
-  font-size: 0.92rem;
-  letter-spacing: 0.04em;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.98rem;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
 }
 
@@ -1227,10 +1232,10 @@ ol {
 }
 
 .card-num {
-  font-family: var(--mono);
+  font-family: var(--serif);
   font-size: 0.78rem;
   color: var(--accent);
-  letter-spacing: 0.1em;
+  letter-spacing: 0.14em;
   margin-bottom: 16px;
 }
 
@@ -1322,7 +1327,7 @@ ol {
 }
 .step h3::before {
   content: "0" counter(step) " · ";
-  font-family: var(--mono);
+  font-family: var(--serif);
   font-size: 0.74rem;
   color: var(--accent);
   letter-spacing: 0.08em;
@@ -1354,13 +1359,13 @@ ol {
 
 .tag {
   display: inline-block;
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.13em;
+  font-family: var(--serif);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--accent-2);
-  border: 1px solid rgba(74, 217, 196, 0.3);
-  background: rgba(74, 217, 196, 0.07);
+  color: var(--accent);
+  border: 1px solid rgba(228, 176, 122, 0.35);
+  background: rgba(228, 176, 122, 0.08);
   padding: 4px 11px;
   border-radius: 999px;
   margin-bottom: 16px;
@@ -1382,7 +1387,7 @@ ol {
 .mock {
   border-radius: var(--r);
   border: 1px solid var(--line-2);
-  background: #0a0c14;
+  background: #1a1511;
   overflow: hidden;
   box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.9);
 }
@@ -1505,7 +1510,7 @@ ol {
   height: 17px;
   border-radius: 4px;
   background: var(--accent-soft);
-  border: 1px solid rgba(124, 140, 255, 0.22);
+  border: 1px solid rgba(228, 176, 122, 0.28);
 }
 
 /* ── About ────────────────────────────────────────────────────────────────── */
@@ -1621,7 +1626,7 @@ ol {
   padding: 13px 15px;
   border-radius: var(--r-sm);
   border: 1px solid var(--line-2);
-  background: #0a0c13;
+  background: #120f0c;
   color: var(--ink);
   font: inherit;
   font-size: 0.96rem;
@@ -1695,7 +1700,8 @@ ol {
 }
 .footer-name {
   margin: 14px 0 4px;
-  font-weight: 620;
+  font-family: var(--serif);
+  font-weight: 600;
   color: var(--ink);
 }
 .footer-sub {
@@ -1774,7 +1780,7 @@ ol {
     display: grid;
   }
   .nav {
-    background: rgba(7, 8, 12, 0.9);
+    background: rgba(20, 17, 14, 0.92);
     backdrop-filter: blur(14px);
     border-bottom-color: var(--line);
   }
